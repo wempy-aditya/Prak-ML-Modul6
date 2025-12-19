@@ -1,0 +1,38 @@
+{
+  "model_architecture": "Deep Tabular Neural Network",
+  "input_features": 97,
+  "training_samples": 30769,
+  "test_samples": 6594,
+  "classes": [
+    0,
+    1
+  ],
+  "numerical_features": [
+    "age",
+    "fnlwgt",
+    "educational-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "gender",
+    "native-country"
+  ],
+  "performance_metrics": {
+    "accuracy": 0.8579011222323324,
+    "precision": 0.7513725490196078,
+    "recall": 0.6070975918884665,
+    "f1_score": 0.6715737819838766,
+    "roc_auc": 0.9120386373238085
+  },
+  "training_epochs": 18,
+  "best_val_accuracy": 0.8621473908424377,
+  "save_timestamp": "2025-11-30 14:43:50"
+}
